@@ -8,5 +8,7 @@ echo $QT_PLUGIN_PATH
 echo $QT_QML_PATH
 cd $DIR
 ./RoboticsServiceProcess &
-./RobotDemoQt
+sleep 1
+
+./RobotDemoQt  
 
