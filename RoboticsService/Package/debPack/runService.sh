@@ -1,3 +1,4 @@
+#!/bin/bash
 DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$DIR:$DIR/lib:$DIR/SDK/x64
 export QT_PLUGIN_PATH=$DIR/plugins/:$QT_PLUGIN_PATH
